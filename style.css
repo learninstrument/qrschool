@@ -1,0 +1,19 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.boxes{
+    display:flex;
+}
+.box1{
+    color:white;
+    background-color:rgb(88, 88, 238);
+    padding:20px;
+    height: 100px;
+    margin:40px;
+    width:100px;
+    font-size:10px;
+    font-weight:600;
+}
